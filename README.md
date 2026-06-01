@@ -1,147 +1,92 @@
-<div align="center">
+# 👋 Hi, I'm Ankush Ananth Bhat
 
-# 👋 Hi there, I'm Ankush Ananth Bhat
+### Full Stack Developer • AI Enthusiast • Cloud Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Frontend+Developer+%26+Tech+Enthusiast;Always+Learning+New+Technologies;Open+to+Full-Time+Opportunities!" alt="Typing SVG" />
+Building scalable web applications, AI-powered products, and cloud-native solutions with modern technologies.
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-
-</div>
+<p align="center">
+  <a href="https://bhatankush.github.io">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/ankushab/">LinkedIn</a> •
+  <a href="mailto:ankushbhataab@gmail.com">Email</a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-🔭 **Passionate Frontend Developer** exploring the depths of modern web technologies
-
-🌱 **Currently Learning:** React.js, Node.js, and Google Cloud Platform
-
-💡 **Always curious** about emerging technologies and best practices
-
-🎯 **Goal:** Contributing to innovative projects that make a difference
-
-📫 **Open to:** Full-time opportunities and exciting collaborations
-
-<br clear="both"/>
+* 💼 Full Stack Developer with 2+ years of industry experience
+* ☁️ Building cloud-native applications on Google Cloud Platform
+* 🤖 Exploring AI Engineering, LLMs, RAG Systems, and AI Agents
+* 🌱 Constantly learning and experimenting with emerging technologies
+* 🎯 Passionate about creating products that solve real-world problems
 
 ---
 
-## 🌱 Currently Learning
+## 🛠️ Tech Stack
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="200">
-<img src="https://skillicons.dev/icons?i=react" width="80" height="80"/>
-<br><b>React.js</b>
-</td>
-<td align="center" width="200">
-<img src="https://skillicons.dev/icons?i=nodejs" width="80" height="80"/>
-<br><b>Node.js</b>
-</td>
-<td align="center" width="200">
-<img src="https://skillicons.dev/icons?i=gcp" width="80" height="80"/>
-<br><b>Google Cloud</b>
-</td>
-<td align="center" width="200">
-<img src="https://skillicons.dev/icons?i=docker" width="80" height="80"/>
-<br><b>Docker</b>
-</td>
-</tr>
-</table>
-</div>
+### Frontend
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css)
+
+### Backend
+
+![Backend](https://skillicons.dev/icons?i=nodejs,express,postgresql,mysql)
+
+### Cloud & DevOps
+
+![Cloud](https://skillicons.dev/icons?i=gcp,docker,githubactions,linux)
+
+### Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,figma)
 
 ---
 
-## 💻 Tech Stack
+## 💼 Experience
 
-<div align="center">
+### Full Stack Developer | Niveus Solutions (NTT DATA)
 
-### Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,javascript,html,css,vite,java,python" />
-
-### Tools & Technologies  
-<img src="https://skillicons.dev/icons?i=mysql,firebase,postgresql,postman" />
-
-### Cloud & Others
-<img src="https://skillicons.dev/icons?i=gcp,git,github,gitlab,vscode,androidstudio,linux,figma" />
-
-</div>
+* Developed and maintained scalable web applications
+* Worked on cloud-native architectures using Google Cloud Platform
+* Built responsive frontend applications using React and Next.js
+* Designed backend services using Node.js, Express, and FastAPI
+* Collaborated with cross-functional teams to deliver production-ready solutions
 
 ---
 
-## 📊 GitHub Analytics
+## 📚 Currently Exploring
 
-<div align="center">
-<table>
-<tr>
-<td width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=BhatAnkush&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-
-</td>
-<td width="50%">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BhatAnkush&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</td>
-</tr>
-</table>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhatAnkush&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
+* AI Agents
+* Retrieval-Augmented Generation (RAG)
+* LLM Application Development
+* System Design
+* Distributed Systems
+* Advanced PostgreSQL
 
 ---
 
-## 🏆 GitHub Trophies
+## 🎯 Current Focus
 
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=BhatAnkush&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies" />
-</div>
-
----
-
-## 🔗 Let's Connect!
-
-<div align="center">
-
-<a href="https://bhatankush.onrender.com/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" alt="Portfolio" />
-</a>
-
-<a href="https://www.linkedin.com/in/ankushab/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://twitter.com/AnkushB68271082" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-</a>
-
-<a href="mailto:ankushbhataab@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-
-</div>
+```text
+Building AI-powered SaaS products
+Learning advanced system design
+Mastering cloud-native development
+Contributing to impactful projects
+```
 
 ---
 
-<div align="center">
+## 📫 Let's Connect
 
-### 💼 Open to Full-Time Opportunities
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-
-**"Code is like humor. When you have to explain it, it's bad."** – Cory House
-
-<img src="https://komarev.com/ghpvc/?username=BhatAnkush&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-
-</div>
+<p align="center">
+  <a href="https://bhatankush.github.io">Portfolio</a> |
+  <a href="https://github.com/BhatAnkush">GitHub</a> |
+  <a href="https://www.linkedin.com/in/ankushab/">LinkedIn</a> |
+  <a href="mailto:ankushbhataab@gmail.com">Email</a>
+</p>
 
 ---
 
-<div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-</div>
+<p align="center">
+  <i>"First solve the problem. Then write the code."</i>
+</p>
