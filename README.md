@@ -28,8 +28,6 @@ I build production web platforms and AI-powered products on Google Cloud. My wor
 |---|---|---|
 | **[TruthLayer](https://github.com/BhatAnkush/truthlayer)** ([Live](https://truthlayer-eight-dusky.vercel.app)) | Turns any news article into an interactive evidence board in under 15 seconds: 4 claim types, 5-dimension manipulation score, cross-source contradiction detection | Next.js 14, TypeScript, Groq (Llama 3.3 70B), React Flow, Prisma, Neon, Clerk |
 | **[Quizzy Spark](https://github.com/BhatAnkush/Quizzy)** ([Live](https://quizzy-jxta.onrender.com/)) | Quiz engine with a built-in GCP certification module, used by 30+ peers; validates uploaded JSON quizzes in real time | React 19, Vite, Context API, Tailwind CSS |
-| **Cloud Manager** *(Niveus, private)* | AI-powered GCP governance platform: 10,000+ resources, 14+ resource types, 300+ daily users, Gemini-based diagnosis across 19 scenarios | React, Node.js, FastAPI, PostgreSQL, Gemini/Vertex AI |
-| **Vendor Onboarding Platform** *(Niveus, private)* | Vendor documents, approvals and contracts in one audited system; cut payment-processing delays by ~70% | Node.js, React, PostgreSQL, RBAC, OTP & SSO |
 | **[Bronze Solar](https://bronzesolar.com/)** • **[Astro Fortune](https://www.astrofortunebykatyaini.com/)** | Two live client websites (one with Razorpay payments) | React, Next.js, Tailwind CSS |
 
 ---
